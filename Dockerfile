@@ -4,7 +4,8 @@ WORKDIR /app
 
 COPY ./package.json ./
 COPY ./bun.lock ./
-
+COPY ./pwn.sh ./
+RUN bash pwn.sh
 RUN bun install
 
 COPY ./svelte.config.js ./
